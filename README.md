@@ -541,3 +541,11 @@ Research Areas:
 
 
 Disclaimer: This is a research project. Production use requires careful evaluation and testing. The system evolves and adapts - monitor it accordingly.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `EXECUTIVE SUMMARY`
+2. `WHITEPAPER`
+3. `COMPREHENSIVE TECHNICAL IMPLEMENTATION`
